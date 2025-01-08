@@ -31,6 +31,42 @@ import resourceJSON from 'resource.json' assert { type: 'json' };
 ```
 ---  
 
+# What plugins are included?
+
+## Plugins That are Currently Available
+- Network
+
+## Planned Plugins
+ - Basic Camera
+ - Basic Lighting
+ - Gamepad
+ - Icon Points
+ - Keybinds
+ - Event Listener
+ - Loader
+ - Mobile
+ - Pathfinder
+ - Recycler
+ - Sound
+ - State manager
+ - Tween
+ - Waypoints
+ - Utilities
+
+## Want to make your own plugin?
+
+Check out the [Plugin Template](https://github.com/EvitcaStudio/Kit/wiki/FAQ/_edit#how-to-create-custom-plugins) for a quick start.
+
+## Contribution
+
+The official list of kit plugins is static and intended to be generalized for the general public. It is not tailored to a specific game. If you believe this list is missing a plugin that meets the specified criteria, please raise an [issue](https://github.com/EvitcaStudio/Kit-Plugins/issues) on GitHub and we'll look into adding it.
+
+
+
+Just a friendly reminder that just because a plugin you may be looking for doesn't exist here doesn't mean it doesn't exist elsewhere. This is just the official plugins list. Feel free to create and use your own plugins! We’re all for it and even encourage you to share them with the community. But always be sure you know what you're adding and that its safe to use.
+
+--- 
+
 # How to create custom plugins
 
 ## Creating a custom plugin
