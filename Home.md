@@ -3,13 +3,14 @@
 # What is Kit?
 Kit is a modern framework designed to streamline the development of both single-player and multiplayer games created with the Vylocity Game Engine. By combining ease of use with powerful tools, Kit offers developers a robust environment for building games with high efficiency and flexibility.
 
+# Key features
 It comes with a plugin system allowing developers to extend functionality and integrate custom features effortlessly. Whether you are working on a solo project or collaborating on a multiplayer experience. Kit is designed to simplify workflows, reduce boilerplate code, and enhance game development productivity.
 
 ## Seamless Plugin Integration  
 
 Extend the framework with custom plugins using the KitPlugin base class. Kit also comes with a collection of default plugins to jumpstart your development. These plugins cover essential game development features, and the list is constantly growing as the community contributes their own.
 
-## Default Plugins:
+## Default Plugins
 
 - Basic Camera
 - Basic Lighting
