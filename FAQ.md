@@ -59,7 +59,7 @@ Check out the [Plugin Template](https://github.com/EvitcaStudio/Kit/wiki/FAQ/#ho
 
 ## Contribution
 
-The official list of kit plugins is static and intended to be generalized for the general public. It is not tailored to a specific game. If you believe this list is missing a plugin that meets the specified criteria, please raise an [issue](https://github.com/EvitcaStudio/Kit-Plugins/issues) on GitHub and we'll look into adding it.
+The official list of kit plugins is static and intended to be generalized for the general public. It is not tailored to a specific game. If you believe this list is missing a plugin that meets the specified criteria, please raise an [issue](https://github.com/EvitcaStudio/Kit/issues) on GitHub and we'll look into adding it.
 
 
 
