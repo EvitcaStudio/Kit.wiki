@@ -1,6 +1,13 @@
+---
+title: Kit
+category: Documents
+
+children:
+    - ./FAQ.md
+---
+
 ![logo-no-background](https://github.com/user-attachments/assets/6aa6b463-bec7-4ec9-b444-b3451cc73df9)
 
-# What is Kit?
 Kit is a modern framework designed to streamline the development of both single-player and multiplayer games created with the Vylocity Game Engine. By combining ease of use with powerful tools, Kit offers developers a robust environment for building games with high efficiency and flexibility.
 
 # Key features

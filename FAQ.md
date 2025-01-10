@@ -1,3 +1,7 @@
+---
+title: FAQ
+group: Kit
+---
 # Importing JSON Resources
 
 Depending on your development stack, importing JSON files may require specific configurations.
