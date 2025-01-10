@@ -55,7 +55,7 @@ import resourceJSON from 'resource.json' assert { type: 'json' };
 
 ## Want to make your own plugin?
 
-Check out the [Plugin Template](https://github.com/EvitcaStudio/Kit/wiki/FAQ/_edit#how-to-create-custom-plugins) for a quick start.
+Check out the [Plugin Template](https://github.com/EvitcaStudio/Kit/wiki/FAQ/#how-to-create-custom-plugins) for a quick start.
 
 ## Contribution
 
